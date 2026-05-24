@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0f172a; /* Slate dark background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.calculator {
+    background-color: #1e293b;
+    padding: 24px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    width: 320px;
+}
+
+#display {
+    width: 100%;
+    height: 70px;
+    background-color: #0f172a;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+    color: #ffffff;
+    font-size: 2rem;
+    text-align: right;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    height: 60px;
+    border: none;
+    border-radius: 12px;
+    background-color: #334155;
+    color: white;
+    font-size: 1.3rem;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #475569;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Color Coding */
+.btn-operator { background-color: #f97316; } /* Orange */
+.btn-operator:hover { background-color: #ea580c; }
+
+.btn-clear, .btn-delete { background-color: #64748b; } /* Grey */
+.btn-clear:hover, .btn-delete:hover { background-color: #475569; }
+
+.btn-equal {
+    background-color: #10b981; /* Green */
+    grid-row: span 2;
+    height: 132px;
+}
+.btn-equal:hover { background-color: #059669; }
+
+.btn-zero {
+    grid-column: span 2;
+}
